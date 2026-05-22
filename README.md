@@ -13,17 +13,24 @@ This means you always see what needs attention most, not just random order or si
 ## 🚀 How to Run
 
 ### Prerequisites
-- Python 3.7 or higher (should be pre-installed on most systems)
+- Python 3.7 or higher
 
-### One-Command Run
+### Run the web app
 ```bash
-python tasklabs.py
+python tasklabs_web.py
 ```
 
-If your machine uses `python3` instead of `python`, run:
+Open your browser to:
+
+```text
+http://127.0.0.1:8000
+```
+
+### Optional CLI mode
+You can still run the terminal version as well:
 
 ```bash
-python3 tasklabs.py
+python tasklabs.py
 ```
 
 The app stores tasks in `tasks.json` automatically in the same folder.
