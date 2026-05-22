@@ -1,0 +1,4 @@
+# Ignore runtime and persistence files
+__pycache__/
+tasks.json
+*.pyc
